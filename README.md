@@ -61,8 +61,3 @@ If you wish to modify the extension or work on its code, follow these steps:
 npx webpack --config webpack.config
 ```
 3. Reload the extension in Chrome by clicking the "Reload" button in the chrome://extensions/ page.
-
-## Contact
-
-Telegram ID: @alexisssol 
-X ID: @alexis_s_sol 
